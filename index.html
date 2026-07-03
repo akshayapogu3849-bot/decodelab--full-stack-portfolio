@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Apex — A premium full-stack training platform for modern developers." />
+  <title>Apex — Full-Stack Training</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="[fonts.googleapis.com](https://fonts.googleapis.com)" />
+  <link rel="preconnect" href="[fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin />
+  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap)" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header class="site-header" role="banner">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="#hero" class="nav__logo" aria-label="Apex home">
+        <span class="logo-mark">A</span>
+        <span class="logo-text">Apex</span>
+      </a>
+
+      <!-- Desktop nav links -->
+      <ul class="nav__links" role="list">
+        <li><a href="#features" class="nav__link">Features</a></li>
+        <li><a href="#how-it-works" class="nav__link">How It Works</a></li>
+        <li><a href="#stats" class="nav__link">Results</a></li>
+        <li><a href="#pricing" class="nav__link">Pricing</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <a href="#pricing" class="btn btn--primary">Get Started</a>
+      </div>
+
+      <!-- Mobile hamburger -->
+      <button
+        class="nav__toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+    </nav>
+
+    <!-- Mobile drawer -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true" role="dialog" aria-label="Mobile navigation">
+      <ul class="mobile-menu__links" role="list">
+        <li><a href="#features" class="mobile-menu__link">Features</a></li>
+        <li><a href="#how-it-works" class="mobile-menu__link">How It Works</a></li>
+        <li><a href="#stats" class="mobile-menu__link">Results</a></li>
+        <li><a href="#pricing" class="mobile-menu__link">Pricing</a></li>
+        <li><a href="#pricing" class="btn btn--primary mobile-menu__cta">Get Started</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <div class="container hero__inner">
+        <div class="hero__badge" aria-label="New release badge">
+          <span class="badge-dot" aria-hidden="true"></span>
+          New — Full-Stack 2.0 curriculum just launched
+        </div>
+        <h1 class="hero__heading" id="hero-heading">
+          Master Modern<br />
+          <em>Full-Stack Development</em>
+        </h1>
+        <p class="hero__sub">
+          A meticulously crafted training platform for developers who want to build
+          real-world applications with confidence, speed, and professional-grade skills.
+        </p>
+        <div class="hero__actions">
+          <a href="#pricing" class="btn btn--primary btn--lg">Start Learning Free</a>
+          <a href="#how-it-works" class="btn btn--ghost btn--lg">See How It Works</a>
+        </div>
+        <p class="hero__note">No credit card required &nbsp;·&nbsp; Cancel anytime</p>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <div class="code-card">
+          <div class="code-card__bar">
+            <span></span><span></span><span></span>
+          </div>
+          <pre class="code-card__body"><code><span class="c-keyword">const</span> <span class="c-var">dev</span> <span class="c-op">=</span> <span class="c-fn">createDeveloper</span>({
+  skills<span class="c-op">:</span> [<span class="c-str">'React'</span>, <span class="c-str">'Node'</span>, <span class="c-str">'SQL'</span>],
+  level<span class="c-op">:</span> <span class="c-str">'senior'</span>,
+  confidence<span class="c-op">:</span> <span class="c-num">100</span>
+});
+
+<span class="c-comment">// You, after Apex</span>
+<span class="c-keyword">await</span> dev.<span class="c-fn">deploy</span>();</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== LOGO BAR ===================== -->
+    <section class="logo-bar" aria-label="Technologies covered">
+      <div class="container">
+        <p class="logo-bar__label">Technologies you'll master</p>
+        <ul class="logo-bar__list" role="list">
+          <li class="logo-bar__item">React</li>
+          <li class="logo-bar__item">Node.js</li>
+          <li class="logo-bar__item">TypeScript</li>
+          <li class="logo-bar__item">PostgreSQL</li>
+          <li class="logo-bar__item">Docker</li>
+          <li class="logo-bar__item">REST & GraphQL</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== FEATURES ===================== -->
+    <section class="features" id="features" aria-labelledby="features-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">What you get</p>
+          <h2 class="section-heading" id="features-heading">Everything you need to go from zero to deployed</h2>
+          <p class="section-sub">Structured curriculum, expert mentorship, and real projects — all in one place.</p>
+        </header>
+
+        <ul class="features__grid" role="list">
+          <li class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3 class="feature-card__title">Structured Curriculum</h3>
+            <p class="feature-card__desc">120+ hours of carefully sequenced lessons. Every module builds on the last, creating a smooth, logical learning path.</p>
+          </li>
+          <li class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3 class="feature-card__title">Learn at Your Pace</h3>
+            <p class="feature-card__desc">Lifetime access to all content. Study on your schedule, revisit lessons anytime, and progress without pressure.</p>
+          </li>
+          <li class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3 class="feature-card__title">Real-World Projects</h3>
+            <p class="feature-card__desc">Build a portfolio of 5 production-grade applications — not toy apps. From auth to deployment, the full stack.</p>
+          </li>
+          <li class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="feature-card__title">Expert Community</h3>
+            <p class="feature-card__desc">Join 12,000+ developers in our private community. Get code reviews, pair programming, and weekly live Q&As.</p>
+          </li>
+          <li class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <h3 class="feature-card__title">Certificate of Completion</h3>
+            <p class="feature-card__desc">Earn a verifiable certificate employers recognize. Share on LinkedIn and your portfolio with one click.</p>
+          </li>
+          <li class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3 class="feature-card__title">Mentor Reviews</h3>
+            <p class="feature-card__desc">Submit projects for detailed, professional code review. Get feedback that mirrors what happens in real engineering teams.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== HOW IT WORKS ===================== -->
+    <section class="how-it-works" id="how-it-works" aria-labelledby="how-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">The process</p>
+          <h2 class="section-heading" id="how-heading">Three steps to your next role</h2>
+        </header>
+
+        <ol class="steps" role="list">
+          <li class="step">
+            <div class="step__number" aria-hidden="true">01</div>
+            <div class="step__content">
+              <h3 class="step__title">Learn the Foundations</h3>
+              <p class="step__desc">Start with HTML, CSS, and JavaScript fundamentals — then graduate to React, Node.js, and databases through guided video lessons and interactive exercises.</p>
+            </div>
+          </li>
+          <li class="step">
+            <div class="step__number" aria-hidden="true">02</div>
+            <div class="step__content">
+              <h3 class="step__title">Build Real Applications</h3>
+              <p class="step__desc">Apply your skills on five increasingly complex projects. Build a REST API, a full-stack SaaS dashboard, and a deployed production app from scratch.</p>
+            </div>
+          </li>
+          <li class="step">
+            <div class="step__number" aria-hidden="true">03</div>
+            <div class="step__content">
+              <h3 class="step__title">Launch Your Career</h3>
+              <p class="step__desc">Polish your portfolio, ace technical interviews with our prep module, and land your first — or next — developer role with confidence.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== STATS ===================== -->
+    <section class="stats" id="stats" aria-labelledby="stats-heading">
+      <div class="container">
+        <h2 class="visually-hidden" id="stats-heading">Platform results and statistics</h2>
+        <ul class="stats__grid" role="list">
+          <li class="stat">
+            <span class="stat__value">12,400+</span>
+            <span class="stat__label">Active learners</span>
+          </li>
+          <li class="stat">
+            <span class="stat__value">94%</span>
+            <span class="stat__label">Completion rate</span>
+          </li>
+          <li class="stat">
+            <span class="stat__value">87%</span>
+            <span class="stat__label">Land a job within 6 months</span>
+          </li>
+          <li class="stat">
+            <span class="stat__value">4.9 ★</span>
+            <span class="stat__label">Average rating</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIAL ===================== -->
+    <section class="testimonial-section" aria-labelledby="testimonial-heading">
+      <div class="container">
+        <h2 class="visually-hidden" id="testimonial-heading">Student testimonials</h2>
+        <figure class="testimonial">
+          <blockquote class="testimonial__quote">
+            "Apex is the most thoughtfully structured learning platform I've encountered. Within four months I went from writing basic HTML to shipping a full-stack product at my new company."
+          </blockquote>
+          <figcaption class="testimonial__author">
+            <div class="testimonial__avatar" aria-hidden="true">JL</div>
+            <div>
+              <strong class="testimonial__name">Jamie Lee</strong>
+              <span class="testimonial__role">Frontend Engineer at Stripe</span>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================== PRICING ===================== -->
+    <section class="pricing" id="pricing" aria-labelledby="pricing-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">Simple pricing</p>
+          <h2 class="section-heading" id="pricing-heading">One plan. Everything included.</h2>
+          <p class="section-sub">No tiers to overthink. Full access, fair price.</p>
+        </header>
+
+        <div class="pricing__grid">
+          <article class="price-card" aria-label="Free plan">
+            <h3 class="price-card__name">Starter</h3>
+            <div class="price-card__price">
+              <span class="price-card__amount">Free</span>
+            </div>
+            <p class="price-card__desc">Perfect for exploring the platform before committing.</p>
+            <ul class="price-card__features" role="list">
+              <li>10 free lessons</li>
+              <li>Community access</li>
+              <li>1 starter project</li>
+            </ul>
+            <a href="#" class="btn btn--outline btn--full">Get Started Free</a>
+          </article>
+
+          <article class="price-card price-card--featured" aria-label="Pro plan — recommended">
+            <div class="price-card__badge">Most Popular</div>
+            <h3 class="price-card__name">Pro</h3>
+            <div class="price-card__price">
+              <span class="price-card__amount">$49</span>
+              <span class="price-card__period">/ month</span>
+            </div>
+            <p class="price-card__desc">Everything you need to go from beginner to job-ready.</p>
+            <ul class="price-card__features" role="list">
+              <li>Full curriculum (120+ hrs)</li>
+              <li>5 real-world projects</li>
+              <li>Mentor code reviews</li>
+              <li>Certificate of completion</li>
+              <li>Live Q&A sessions</li>
+              <li>Private community</li>
+            </ul>
+            <a href="#" class="btn btn--primary btn--full">Start Free 14-Day Trial</a>
+          </article>
+
+          <article class="price-card" aria-label="Team plan">
+            <h3 class="price-card__name">Team</h3>
+            <div class="price-card__price">
+              <span class="price-card__amount">$39</span>
+              <span class="price-card__period">/ seat / mo</span>
+            </div>
+            <p class="price-card__desc">Upskill your engineering team with team-wide analytics.</p>
+            <ul class="price-card__features" role="list">
+              <li>Everything in Pro</li>
+              <li>Team dashboard</li>
+              <li>Progress reporting</li>
+              <li>Priority support</li>
+            </ul>
+            <a href="#" class="btn btn--outline btn--full">Contact Sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ACCORDION ===================== -->
+    <section class="faq" aria-labelledby="faq-heading">
+      <div class="container faq__inner">
+        <header class="section-header section-header--left">
+          <p class="section-eyebrow">FAQ</p>
+          <h2 class="section-heading" id="faq-heading">Common questions</h2>
+        </header>
+
+        <dl class="accordion" role="list">
+
+          <div class="accordion__item" role="listitem">
+            <dt>
+              <button
+                class="accordion__trigger"
+                aria-expanded="false"
+                aria-controls="faq-1"
+                id="faq-trigger-1"
+              >
+                Do I need prior coding experience?
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </dt>
+            <dd class="accordion__panel" id="faq-1" role="region" aria-labelledby="faq-trigger-1" hidden>
+              <p>No. The curriculum is designed to take complete beginners to job-ready full-stack developers. If you already have some experience, you can skip ahead using our diagnostic assessment.</p>
+            </dd>
+          </div>
+
+          <div class="accordion__item" role="listitem">
+            <dt>
+              <button
+                class="accordion__trigger"
+                aria-expanded="false"
+                aria-controls="faq-2"
+                id="faq-trigger-2"
+              >
+                How long does the full program take?
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </dt>
+            <dd class="accordion__panel" id="faq-2" role="region" aria-labelledby="faq-trigger-2" hidden>
+              <p>Most students complete the full curriculum in 4–6 months studying 10–15 hours per week. Because it's self-paced, you can finish faster or take your time.</p>
+            </dd>
+          </div>
+
+          <div class="accordion__item" role="listitem">
+            <dt>
+              <button
+                class="accordion__trigger"
+                aria-expanded="false"
+                aria-controls="faq-3"
+                id="faq-trigger-3"
+              >
+                Can I cancel my subscription anytime?
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </dt>
+            <dd class="accordion__panel" id="faq-3" role="region" aria-labelledby="faq-trigger-3" hidden>
+              <p>Yes. There are no lock-in contracts. Cancel at any time from your account settings, and you'll retain access until the end of your billing period.</p>
+            </dd>
+          </div>
+
+          <div class="accordion__item" role="listitem">
+            <dt>
+              <button
+                class="accordion__trigger"
+                aria-expanded="false"
+                aria-controls="faq-4"
+                id="faq-trigger-4"
+              >
+                Is there a money-back guarantee?
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </dt>
+            <dd class="accordion__panel" id="faq-4" role="region" aria-labelledby="faq-trigger-4" hidden>
+              <p>Yes. We offer a 30-day, no-questions-asked refund. If Apex isn't the right fit, email us and you'll receive a full refund within 3 business days.</p>
+            </dd>
+          </div>
+
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===================== CTA BANNER ===================== -->
+    <section class="cta-banner" aria-labelledby="cta-heading">
+      <div class="container cta-banner__inner">
+        <h2 class="cta-banner__heading" id="cta-heading">Ready to level up?</h2>
+        <p class="cta-banner__sub">Join thousands of developers already building their future with Apex.</p>
+        <a href="#pricing" class="btn btn--primary btn--lg">Start Your Free Trial</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#hero" class="nav__logo footer__logo" aria-label="Apex home">
+          <span class="logo-mark">A</span>
+          <span class="logo-text">Apex</span>
+        </a>
+        <p class="footer__tagline">Turning curious people into confident developers.</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <div class="footer__col">
+          <p class="footer__col-title">Product</p>
+          <ul role="list">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#">Roadmap</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">Company</p>
+          <ul role="list">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">Legal</p>
+          <ul role="list">
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="footer__bottom container">
+      <p>&copy; 2026 Apex Training, Inc. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
